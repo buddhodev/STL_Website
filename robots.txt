@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stlab.iiti.ac.in/sitemap.xml
